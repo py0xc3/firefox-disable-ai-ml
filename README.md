@@ -18,7 +18,7 @@ Changes about this will be aligned with downstream (CentOS Stream, Alma, Rocky).
 
 ## Community-effort to keep the preferences of this package up to date against Firefox versions
 
-This package is intended to be a community effort, in which every Firefox user who knows of `about:config` can contribute: if any one user finds changed or new AI/ML settings that enable any AI/ML despite the installed package, they can report it against the [source repo](https://github.com/py0xc3/ff-disable-ai-ml/issues) so that all users can get an update that keeps AI/ML disabled through the package. 
+This package is intended to be a community effort, in which every Firefox user who knows of `about:config` can contribute: if any one user finds changed or new AI/ML settings that enable any AI/ML despite the installed package, they can report it against the [source repo](https://github.com/py0xc3/firefox-disable-ai-ml/issues) so that all users can get an update that keeps AI/ML disabled through the package. 
 
 # Implementation
 
@@ -28,4 +28,4 @@ Disabling the AI features in Firefox by default will not be possible and this pa
 
 # Versions, migrated repo
 
-This source repo was migrated from [ff-disable-ai-ml](https://github.com/py0xc3/ff-disable-ai-ml): versions 0.1 to 0.3 are in the original repo. This one begins with 0.4.
+This source repo was migrated from [ff-disable-ai-ml](https://github.com/py0xc3/ff-disable-ai-ml): versions 0.1 to 0.3 are in the original repo. This one begins with 0.4. Do no longer use the original repo!
